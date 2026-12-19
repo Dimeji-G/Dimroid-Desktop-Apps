@@ -26,6 +26,7 @@ This repository tracks releases for all Dimroid-built desktop apps. Each release
 | [Africa Quest](https://github.com/Dimeji-G/Dimroid-Desktop-Apps/releases/tag/AFRICA_QUEST-v3.0.0) | A timed 'name the 54 countries of Africa' game. | 3.0.0 | Windows, macOS | Yes |
 | [Coolify Manager](https://github.com/Dimeji-G/Dimroid-Desktop-Apps/releases/tag/COOLIFY_MANAGER-v3.0.0) | Desktop control panel for a Coolify server: deploy, restart, clean up and read logs. | 3.0.0 | Windows, macOS | Yes |
 | [Watermark Studio](https://github.com/Dimeji-G/Dimroid-Desktop-Apps/releases/tag/WATERMARK_STUDIO-v3.0.0) | Watermark videos in batches on a timeline, with text and logo layers. ffmpeg is built in. Mac: macOS 12 or later. | 3.0.0 | Windows, macOS | Yes |
+| [IAYPN Log Desk](https://github.com/Dimeji-G/Dimroid-Desktop-Apps/releases/tag/IAYPN_LOG_DESK-v1.0.0) | Paper International Award logbooks into the Online Record Book: read the handwriting, check each entry, upload. Needs Google Chrome. | 1.0.0 | Windows, macOS | Yes |
 
 Every download link points to that app's latest release. macOS builds run on Apple Silicon Macs with macOS 11 or later.
 
